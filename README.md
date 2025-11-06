@@ -301,7 +301,8 @@ def test_validar_disponibilidad():
 
 ## 📁 Entregables
 
-
+Link video: https://youtu.be/9dot7PtE1i4 
+Link Drive: https://drive.google.com/drive/folders/1YU2pSwt9NUF7HHfBOwWmfO3h_ESgqLvG?usp=sharing 
 
 ## 📄 Licencia
 
